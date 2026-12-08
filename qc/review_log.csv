@@ -1,0 +1,21 @@
+image,issue,status,reason,reviewer
+d22_wa04.jpg,R_PENDING (7fceb871ac636a18-b2): can_review is set,confirmed,Đối tượng là trẻ em trong child_seat S3 nên bật can_review=true đúng quy định docs/GUIDELINE.md,Lương Hoàng Bảo Trân
+d22_wa05.jpg,R_PENDING (ccd364e53932983f-b2): can_review is set,confirmed,Đối tượng là trẻ em nằm trong child_seat S3 tối nên bật can_review=true đúng quy định; chưa đủ scope Pose (<6 điểm visible và không thấy đầu),Lương Hoàng Bảo Trân
+d22_wa11.jpg,E_SEAT_LAYOUT (865da63d190cf090-b1): seat S1 is not_present on this camera,open,exports/after/oms.xml vẫn đang giữ seat=S1 từ prelabel; cần sửa lại thành seat=S5 trong CVAT và export lại trước khi Release,Lương Hoàng Bảo Trân
+d22_wa14.jpg,"R_DUP_SEAT (16596c5ce08d9d01-b1|b2): more than one person on the same seat S3",ignored,Ảnh thực tế có 2 người cùng ngồi/bế nhau tại vị trí ghế S3 nên cảnh báo trùng ghế là hợp lệ,Lương Hoàng Bảo Trân
+d22_wa11.jpg,"OMS S5: bản C gán child_seat, bản D gán person adult",fixed,Ảnh thấy rõ người mặc áo trắng ngồi S5; lỗi prelabel sai lớp chưa sửa. Đổi thành person adult S5,Vũ Tuyết Trinh
+d22_wa13.jpg,OMS S3: bản C thiếu person trẻ trong child_seat,fixed,Tăng sáng ảnh thấy em bé trong ghế trẻ S3; thêm person age=child can_review=true,Vũ Tuyết Trinh
+d22_wa15.jpg,OMS S5: bản C thiếu child_seat,fixed,Bé ngồi trong ghế trẻ S5; guideline yêu cầu gán mọi child_seat,Vũ Tuyết Trinh
+d22_wa15.jpg,OMS S5 person trẻ: bản C can_review=false,fixed,Guideline: age=child phải bật can_review,Vũ Tuyết Trinh
+d22_wa17.jpg,OMS S3: bản C thiếu person trẻ trong child_seat,fixed,Ảnh thấy rõ bé áo xanh trong ghế trẻ S3; thêm person age=child can_review=true,Vũ Tuyết Trinh
+d22_wa08.jpg,"OMS child_seat S3 và person S5: bản B occluded=0, bản D occluded=1",fixed,"Box chạm mép dưới ảnh, phần dưới bị khuất; theo gold demo D3 đặt occluded=1",Vũ Tuyết Trinh
+d22_wa08.jpg,"OMS person S5 belt: bản B not_fastened, bản D unknown",open,"Không thấy dây trên vùng thân; guideline nghiêng not_fastened, gold demo D3 dùng unknown. Cần nhóm thống nhất",Vũ Tuyết Trinh
+d22_wa20.jpg,Pose: bản B skeleton seat=S3 nhưng bé ngồi S5,fixed,S3 là ghế trẻ trống; skeleton phải seat=S5 để nối với box person S5,Vũ Tuyết Trinh
+d22_wa08.jpg,"Pose person S5: bản B đặt gối ID14/15 visible, hông ID12/13 visible",fixed,Gối nằm ngoài khung ảnh -> outside; hông bị tay và áo che -> occluded,Vũ Tuyết Trinh
+d22_wa08.jpg,Pose person S5: ID6 vai và ID8 khuỷu phải ảnh lệch 40-84px giữa hai bản,fixed,Điểm bản B nằm trên thân áo; chốt theo vị trí vai và khuỷu trên ống tay bên phải ảnh,Vũ Tuyết Trinh
+d22_wa13.jpg,"Pose em bé S3: bản B mũi và 2 mắt visible, bản D occluded",ignored,Tăng sáng ảnh thấy rõ mặt bé; giữ visible theo bản B,Vũ Tuyết Trinh
+d22_wa08.jpg,"Pose trẻ S3: bản B mũi visible, mắt occluded; bản D mũi occluded, mắt outside",fixed,"Bé cúi gằm, mặt bị đầu che: mũi occluded, mắt outside",Vũ Tuyết Trinh
+d22_wa08.jpg,"Pose trẻ S3 ID4 tai phải ảnh: bản B visible, bản D outside",ignored,Phóng to thấy rõ tai bên phải đầu; giữ visible theo bản B,Vũ Tuyết Trinh
+d22_wa08.jpg,"Pose trẻ S3 ID7 vai trái ảnh: bản B occluded, bản D visible",ignored,Vai bị bàn tay bé che (tay đưa lên mặt); giữ occluded theo bản B,Vũ Tuyết Trinh
+d22_wa13.jpg,"Pose em bé S3 ID8 khuỷu phải ảnh: bản B visible, bản D occluded",ignored,Tăng sáng thấy rõ cánh tay và khuỷu; giữ visible theo bản B,Vũ Tuyết Trinh
+d22_wa13.jpg,"Pose em bé S3 ID16 cổ chân phải ảnh: bản B visible, bản D occluded",ignored,Bàn chân lộ rõ ở mép dưới ghế; giữ visible theo bản B,Vũ Tuyết Trinh

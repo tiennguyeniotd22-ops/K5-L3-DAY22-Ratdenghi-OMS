@@ -1,0 +1,9 @@
+item,question,answer,evidence,reviewer
+1,Mọi person kể cả trẻ đã có box?,yes,20 ảnh trong exports/after/oms.xml có 27 box; đã rà soát bổ sung person trẻ tại d22_wa04.jpg d22_wa05.jpg d22_wa13.jpg d22_wa15.jpg d22_wa17.jpg,Lương Hoàng Bảo Trân
+2,Mọi child_seat kể cả ghế trống đã có box?,yes,Đã gán đầy đủ child_seat kể cả ghế trẻ trống (S3 ở d22_wa20.jpg và d22_wa15.jpg) theo docs/GUIDELINE.md,Lương Hoàng Bảo Trân
+3,Seat đúng seat map và trùng ghế có lý do?,no,d22_wa14.jpg trùng ghế S3 (R_DUP_SEAT) hợp lệ do 2 người cùng vị trí ghế; tuy nhiên d22_wa11.jpg trong exports/after/oms.xml vẫn còn seat=S1 (E_SEAT_LAYOUT) chưa đổi sang S5,Lương Hoàng Bảo Trân
+4,Age có căn cứ và ca nghi trẻ đã can_review?,yes,Các ca trẻ em (d22_wa04.jpg d22_wa05.jpg d22_wa13.jpg d22_wa15.jpg d22_wa17.jpg) đã bật can_review=true; checker báo R_PENDING hợp lệ trên d22_wa04.jpg và d22_wa05.jpg,Lương Hoàng Bảo Trân
+5,Belt khớp bằng chứng nhìn thấy?,yes,Đã đối chiếu dây an toàn theo ảnh thực tế (fastened/not_fastened/unknown); ghi nhận 1 ca bất đồng belt ở d22_wa08.jpg trong qc/review_log.csv,Lương Hoàng Bảo Trân
+6,Item đủ cỡ và không phải bộ phận xe?,yes,Không gán nhầm bộ phận xe thành item; các đối tượng trong 20 ảnh tuân thủ schema config/schema/oms_v1.json,Lương Hoàng Bảo Trân
+7,Box ôm phần nhìn thấy và occluded đúng?,yes,Đã rà soát box chạm mép ảnh (như d22_wa08.jpg S3/S5) và bật occluded=1 theo chuẩn gold demo D3,Lương Hoàng Bảo Trân
+8,Đã lưu và export XML đủ thuộc tính?,yes,Đủ 4 tệp exports/before/{oms,pose}.xml (20 ảnh / 8 ảnh) và exports/after/{oms,pose}.xml (20 ảnh / 8 ảnh); đã strip-metadata,Lương Hoàng Bảo Trân
